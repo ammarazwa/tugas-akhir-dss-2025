@@ -8,7 +8,7 @@ Proyek ini dikembangkan sebagai tugas akhir **UAS Decision Support System**.
 ## 🌐 Live Demo
 
 > 🔗 **MARKET SYNC – Live Demo**  
-> https://your-deployment-url  
+> https://marketsync-dss.streamlit.app/
 
 ## 👩‍💻 Team Members
 
